@@ -14,7 +14,7 @@ namespace Tyuiu.SprintAP.Sprint4.Task5.V13.Test
             {
                 for (int j = 0; j < expected.GetLength(1); j++)
                 {
-                    Assert.AreEqual(expected[i, j], actual[i, j], $"Célula [{i}, {j}]");
+                    Assert.AreEqual(expected[i, j], actual[i, j], $"Элемент [{i}, {j}]");
                 }
             }
         }
