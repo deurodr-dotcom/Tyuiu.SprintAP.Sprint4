@@ -1,6 +1,6 @@
-using Tyuiu.SprintAP.Sprint4.Task0.V30.Lib;
+using Tyuiu.SprintAP.Sprint4.Task1.V30.Lib;
 
-namespace Tyuiu.SprintAP.Sprint4.Task0.V30
+namespace Tyuiu.SprintAP.Sprint4.Task1.V30
 {
     internal class Program
     {
@@ -13,7 +13,7 @@ namespace Tyuiu.SprintAP.Sprint4.Task0.V30
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #4                                                               *");
             Console.WriteLine("* Тема: Одномерные массивы                                                *");
-            Console.WriteLine("* Задание #0                                                              *");
+            Console.WriteLine("* Задание #1                                                              *");
             Console.WriteLine("* Вариант #30                                                             *");
             Console.WriteLine("* Выполнил: Alceu Paulo Rodrigues| ИИПБ-23-1                              *");
             Console.WriteLine("***************************************************************************");
@@ -48,7 +48,7 @@ namespace Tyuiu.SprintAP.Sprint4.Task0.V30
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine(ds.GetMultEvenArrEl(array));
+            Console.WriteLine(ds.Calculate(array));
 
             Console.ReadLine();
         }
