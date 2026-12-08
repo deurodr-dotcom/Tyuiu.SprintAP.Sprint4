@@ -1,2 +1,7 @@
 <Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.SprintAP.Sprint5.Task0.V1.Lib/Tyuiu.SprintAP.Sprint5.Task0.V1.Lib.csproj" Id="3c468700-f980-4157-b325-53e5af24cb00" />
+    <Project Path="Tyuiu.SprintAP.Sprint5.Task0.V1.Test/Tyuiu.SprintAP.Sprint5.Task0.V1.Test.csproj" Id="ec873a8c-6ffa-4e7f-902e-9367fbc25fc7" />
+    <Project Path="Tyuiu.SprintAP.Sprint5.Task0.V1/Tyuiu.SprintAP.Sprint5.Task0.V1.csproj" Id="2247b6a9-da7d-45ab-8764-f47ba5d8f876" />
+  </Folder>
 </Solution>
